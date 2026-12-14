@@ -1,6 +1,9 @@
 # CS 230 - The Gaming Room: Draw It or Lose It
 
-This repository contains the Java domain model prototype (from Project One) and systems architecture recommendations for multi-platform deployment (Project Three).
+This repository contains the complete CS 230 coursework for The Gaming Room client:
+- Java domain model prototype (Project One)
+- Software Design Document with systems architecture recommendations (Project Three)
+- Dropwizard REST API authentication prototype (GameAuth)
 
 ## Domain Model (Project One)
 The domain logic implements:
@@ -9,6 +12,11 @@ The domain logic implements:
 - Entity base class with inheritance for Game, Team, and Player
 
 Source code is under `src/com/gamingroom/`.
+
+## GameAuth REST Prototype
+A Dropwizard-based REST API demonstrating client-server architecture with Basic Authentication and role-based authorization. Located under `gameauth/`.
+
+See `gameauth/README.md` for build and run instructions.
 
 ## Systems Architecture Recommendations (Project Three)
 Recommended approach for expanding to web and multi-platform:
@@ -21,7 +29,7 @@ Recommended approach for expanding to web and multi-platform:
 
 The full Software Design Document is included as `SoftwareDesignDocument.md`.
 
-## How to Run
+## How to Run the Domain Model
 Import sources into an IDE or compile with `javac` and run `com.gamingroom.ProgramDriver`.
 
 Technology Consultant: Megan Brackat
